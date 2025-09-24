@@ -1,0 +1,63 @@
+[submodule "nocode"]
+	path = nocode
+	url = https://github.com/kelseyhightower/nocode.git
+[submodule "fizzbuzz"]
+	path = fizzbuzz
+	url = https://github.com/EnterpriseQualityCoding/FizzBuzzEnterpriseEdition.git
+[submodule "anime-books"]
+	path = anime-books
+	url = https://github.com/cat-milk/Anime-Girls-Holding-Programming-Books.git
+[submodule "git-muzak"]
+	path = git-muzak
+	url = https://github.com/mroth/git-muzak.git
+[submodule "git-self-blame"]
+	path = git-self-blame
+	url = https://github.com/JacobEvelyn/git-self-blame.git
+[submodule "i-made-this"]
+	path = i-made-this
+	url = https://github.com/alichtman/i-made-this.git
+[submodule "is-positive"]
+	path = is-positive
+	url = https://github.com/kevva/is-positive.git
+[submodule "not-paid"]
+	path = not-paid
+	url = https://github.com/kleampa/not-paid.git
+[submodule "FunnyAlgorithms"]
+	path = FunnyAlgorithms
+	url = https://github.com/ReciHub/FunnyAlgorithms.git
+[submodule "thefuck"]
+	path = thefuck
+	url = https://github.com/nvbn/thefuck.git
+[submodule "my_first_calculator"]
+	path = my_first_calculator
+	url = https://github.com/AceLewis/my_first_calculator.py.git
+[submodule "how-to-exit-vim"]
+	path = how-to-exit-vim
+	url = https://github.com/hakluke/how-to-exit-vim.git
+[submodule "unmaintainable-code"]
+	path = unmaintainable-code
+	url = https://github.com/Droogans/unmaintainable-code.git
+[submodule "bad-licenses"]
+	path = bad-licenses
+	url = https://github.com/ErikMcClure/bad-licenses.git
+[submodule "Potato"]
+	path = Potato
+	url = https://github.com/drtshock/Potato.git
+[submodule "devjoke"]
+	path = devjoke
+	url = https://github.com/shrutikapoor08/devjoke.git
+[submodule "joke-dataset"]
+	path = joke-dataset
+	url = https://github.com/taivop/joke-dataset.git
+[submodule "short-jokes-dataset"]
+	path = short-jokes-dataset
+	url = https://github.com/amoudgl/short-jokes-dataset.git
+[submodule "JokeAPI-v2"]
+	path = JokeAPI-v2
+	url = https://git.sv443.net/Sv443/JokeAPI-v2.git
+[submodule "UXVIDEOS"]
+	path = UXVIDEOS
+	url = https://github.com/kikobr/UXVIDEOS.git
+[submodule "http-cat"]
+	path = http-cat
+	url = https://github.com/httpcats/http.cat.git
